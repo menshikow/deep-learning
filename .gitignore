@@ -111,6 +111,9 @@ cython_debug/
 *.joblib
 *.model
 
+# Datasets (MNIST, CIFAR-10, Tiny Shakespeare, ...)
+data/
+
 # Dataset files (uncomment if you want to ignore datasets)
 # *.csv
 # *.json
@@ -148,3 +151,5 @@ Thumbs.db
 *.temp
 temp/
 tmp/
+
+notes/
